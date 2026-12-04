@@ -93,7 +93,7 @@ modules:
         # The version is read from git tags (cmake/GitVersion.cmake); a shallow
         # fetch has none, and the build would call itself 0.0.0-unknown
         disable-shallow-clone: true
-        tag: v2.2.5
-        commit: d1186f54cf0594705dedea2baec3078e4c2dd819
+        tag: v2.2.6
+        commit: 7d4bcb2a50f8d0a7cf8252bdbcee20e875b5db77
 
       - cargo-sources.json

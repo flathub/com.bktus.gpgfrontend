@@ -1744,14 +1744,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/pgp/pgp-0.21.0.crate",
-        "sha256": "ae70f4d9325a391db30d115d6191a7bb67cec856aa0bba131290f0c4e09a532a",
-        "dest": "cargo/vendor/pgp-0.21.0"
+        "url": "https://static.crates.io/crates/pgp/pgp-0.21.1.crate",
+        "sha256": "c7275cbf21850789239e1be05d9a887e6bba6aa8085a81be09ca021c8379baef",
+        "dest": "cargo/vendor/pgp-0.21.1"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"ae70f4d9325a391db30d115d6191a7bb67cec856aa0bba131290f0c4e09a532a\", \"files\": {}}",
-        "dest": "cargo/vendor/pgp-0.21.0",
+        "contents": "{\"package\": \"c7275cbf21850789239e1be05d9a887e6bba6aa8085a81be09ca021c8379baef\", \"files\": {}}",
+        "dest": "cargo/vendor/pgp-0.21.1",
         "dest-filename": ".cargo-checksum.json"
     },
     {
