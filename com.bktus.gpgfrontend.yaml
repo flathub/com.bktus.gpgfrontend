@@ -94,6 +94,7 @@ modules:
         # fetch has none, and the build would call itself 0.0.0-unknown
         disable-shallow-clone: true
         tag: v2.3.0-rc.2
-        commit: 9fcf15aa9492afa92eb36f98998027b0ae960efc
+        tag: v2.2.6
+        commit: 7d4bcb2a50f8d0a7cf8252bdbcee20e875b5db77
 
       - cargo-sources.json
