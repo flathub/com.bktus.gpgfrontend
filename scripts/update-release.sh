@@ -103,8 +103,9 @@ echo "${GENERATOR_SHA256}  ${work}/flatpak-cargo-generator.py" |
 "${PYTHON}" -I "${work}/flatpak-cargo-generator.py" \
   "${work}/Cargo.lock" -o "${CARGO_SOURCES}"
 
-# 7. The manifest: the tag right before the commit, both in place
-sed -i -E "/^ +tag: v[0-9.]+$/d" "${MANIFEST}"
+# 7. The manifest: the tag right before the commit, both in place. The pinned
+#    tag may be a release candidate's (vX.Y.0-rc.N)
+sed -i -E "/^ +tag: v[0-9][0-9A-Za-z.-]*$/d" "${MANIFEST}"
 sed -i -E "s/^( +)commit: [0-9a-f]{40}$/\\1tag: ${tag}\\n\\1commit: ${commit}/" \
   "${MANIFEST}"
 
